@@ -3019,32 +3019,143 @@
     {
       "id": "survival-story",
       "group": "Список из 50",
-      "en": "survival story",
+      "en": "the truth about survival story",
       "ru": "чудеса выживания",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "survival story",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.05,
+          "channels": 36
+        },
+        {
+          "format": "explained",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.09,
+          "channels": 31
+        },
+        {
+          "format": "full story",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.12,
+          "channels": 32
+        },
+        {
+          "format": "the truth about",
+          "score": 0.72,
+          "longShare": 1,
+          "smallShare": 0.3,
+          "channels": 22
+        },
+        {
+          "format": "",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.12,
+          "channels": 33
+        }
+      ]
     },
     {
       "id": "myths-debunked",
       "group": "Список из 50",
-      "en": "myths debunked",
+      "en": "myths debunked documentary",
       "ru": "разрушаем мифы",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "myths debunked",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.14,
+          "channels": 42
+        },
+        {
+          "format": "explained",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.09,
+          "channels": 49
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 27
+        },
+        {
+          "format": "the truth about",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.07,
+          "channels": 48
+        },
+        {
+          "format": "",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.12,
+          "channels": 45
+        }
+      ]
     },
     {
       "id": "future-predictions",
       "group": "Список из 50",
-      "en": "future predictions",
+      "en": "future predictions documentary",
       "ru": "прогнозы на будущее",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "future predictions",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.68,
+          "longShare": 1,
+          "smallShare": 0.21,
+          "channels": 43
+        },
+        {
+          "format": "explained",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 45
+        },
+        {
+          "format": "full story",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.07,
+          "channels": 38
+        },
+        {
+          "format": "the truth about",
+          "score": 0.71,
+          "longShare": 1,
+          "smallShare": 0.28,
+          "channels": 42
+        },
+        {
+          "format": "",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.06,
+          "channels": 38
+        }
+      ]
     },
     {
       "id": "alternate-history",
