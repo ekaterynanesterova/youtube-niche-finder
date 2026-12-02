@@ -3160,32 +3160,143 @@
     {
       "id": "alternate-history",
       "group": "Список из 50",
-      "en": "alternate history",
+      "en": "alternate history full story",
       "ru": "что было бы, если",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "alternate history",
-      "format": ""
+      "format": "full story",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.09,
+          "channels": 27
+        },
+        {
+          "format": "explained",
+          "score": 0.71,
+          "longShare": 1,
+          "smallShare": 0.38,
+          "channels": 20
+        },
+        {
+          "format": "full story",
+          "score": 0.84,
+          "longShare": 1,
+          "smallShare": 0.6,
+          "channels": 27
+        },
+        {
+          "format": "the truth about",
+          "score": 0.85,
+          "longShare": 1,
+          "smallShare": 0.63,
+          "channels": 36
+        },
+        {
+          "format": "",
+          "score": 0.59,
+          "longShare": 1,
+          "smallShare": 0.25,
+          "channels": 11
+        }
+      ]
     },
     {
       "id": "strategy-breakdown",
       "group": "Список из 50",
-      "en": "strategy breakdown",
+      "en": "strategy breakdown documentary",
       "ru": "разборы стратегий",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "strategy breakdown",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.9,
+          "longShare": 1,
+          "smallShare": 0.75,
+          "channels": 14
+        },
+        {
+          "format": "explained",
+          "score": 0.73,
+          "longShare": 1,
+          "smallShare": 0.33,
+          "channels": 41
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 21
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 16
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 41
+        }
+      ]
     },
     {
       "id": "secret-empire",
       "group": "Список из 50",
-      "en": "secret empire",
+      "en": "secret empire documentary",
       "ru": "тайные империи",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "secret empire",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.7,
+          "longShare": 1,
+          "smallShare": 0.25,
+          "channels": 42
+        },
+        {
+          "format": "explained",
+          "score": 0.66,
+          "longShare": 1,
+          "smallShare": 0.14,
+          "channels": 28
+        },
+        {
+          "format": "full story",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.12,
+          "channels": 46
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 15
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 44
+        }
+      ]
     },
     {
       "id": "corporate-collapse",
