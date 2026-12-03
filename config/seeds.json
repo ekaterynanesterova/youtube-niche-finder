@@ -3301,32 +3301,143 @@
     {
       "id": "corporate-collapse",
       "group": "Список из 50",
-      "en": "corporate collapse",
+      "en": "corporate collapse explained",
       "ru": "крахи корпораций",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "corporate collapse",
-      "format": ""
+      "format": "explained",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.78,
+          "longShare": 1,
+          "smallShare": 0.45,
+          "channels": 28
+        },
+        {
+          "format": "explained",
+          "score": 1,
+          "longShare": 1,
+          "smallShare": 1,
+          "channels": 20
+        },
+        {
+          "format": "full story",
+          "score": 0.8,
+          "longShare": 1,
+          "smallShare": 0.5,
+          "channels": 27
+        },
+        {
+          "format": "the truth about",
+          "score": 1,
+          "longShare": 1,
+          "smallShare": 1,
+          "channels": 29
+        },
+        {
+          "format": "",
+          "score": 0.69,
+          "longShare": 1,
+          "smallShare": 0.23,
+          "channels": 47
+        }
+      ]
     },
     {
       "id": "marketing-genius",
       "group": "Список из 50",
-      "en": "marketing genius",
+      "en": "the truth about marketing genius",
       "ru": "гениальный маркетинг",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "marketing genius",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.75,
+          "longShare": 1,
+          "smallShare": 0.38,
+          "channels": 32
+        },
+        {
+          "format": "explained",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.11,
+          "channels": 43
+        },
+        {
+          "format": "full story",
+          "score": 0.7,
+          "longShare": 1,
+          "smallShare": 0.25,
+          "channels": 17
+        },
+        {
+          "format": "the truth about",
+          "score": 1,
+          "longShare": 1,
+          "smallShare": 1,
+          "channels": 13
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 38
+        }
+      ]
     },
     {
       "id": "innovation-story",
       "group": "Список из 50",
-      "en": "innovation story",
+      "en": "innovation story documentary",
       "ru": "истории инноваций",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "innovation story",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.78,
+          "longShare": 1,
+          "smallShare": 0.45,
+          "channels": 29
+        },
+        {
+          "format": "explained",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 3
+        },
+        {
+          "format": "full story",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.09,
+          "channels": 48
+        },
+        {
+          "format": "the truth about",
+          "score": 0.8,
+          "longShare": 1,
+          "smallShare": 0.5,
+          "channels": 10
+        },
+        {
+          "format": "",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.17,
+          "channels": 46
+        }
+      ]
     },
     {
       "id": "military-strategy",
