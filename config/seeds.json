@@ -3583,32 +3583,143 @@
     {
       "id": "movie-production",
       "group": "Список из 50",
-      "en": "movie production",
+      "en": "movie production full story",
       "ru": "как снимали кино",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "movie production",
-      "format": ""
+      "format": "full story",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.66,
+          "longShare": 1,
+          "smallShare": 0.16,
+          "channels": 30
+        },
+        {
+          "format": "explained",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.17,
+          "channels": 38
+        },
+        {
+          "format": "full story",
+          "score": 0.73,
+          "longShare": 1,
+          "smallShare": 0.33,
+          "channels": 34
+        },
+        {
+          "format": "the truth about",
+          "score": 0.74,
+          "longShare": 1,
+          "smallShare": 0.35,
+          "channels": 34
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 43
+        }
+      ]
     },
     {
       "id": "ai-explained",
       "group": "Список из 50",
-      "en": "artificial intelligence explained",
+      "en": "artificial intelligence documentary",
       "ru": "AI простым языком",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "artificial intelligence",
-      "format": "explained"
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.02,
+          "channels": 29
+        },
+        {
+          "format": "explained",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 33
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 41
+        },
+        {
+          "format": "the truth about",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 40
+        },
+        {
+          "format": "",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 37
+        }
+      ]
     },
     {
       "id": "startup-story",
       "group": "Список из 50",
-      "en": "startup story",
+      "en": "startup story full story",
       "ru": "кейсы стартапов",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "startup story",
-      "format": ""
+      "format": "full story",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 42
+        },
+        {
+          "format": "explained",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 17
+        },
+        {
+          "format": "full story",
+          "score": 0.7,
+          "longShare": 1,
+          "smallShare": 0.25,
+          "channels": 46
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 28
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 35
+        }
+      ]
     },
     {
       "id": "millionaire-habits",
