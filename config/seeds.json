@@ -3865,12 +3865,49 @@
     {
       "id": "disaster-doc",
       "group": "Список из 50",
-      "en": "disaster explained",
+      "en": "disaster documentary",
       "ru": "разбор катастроф",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "disaster",
-      "format": "explained"
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 32
+        },
+        {
+          "format": "explained",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.07,
+          "channels": 38
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 36
+        },
+        {
+          "format": "the truth about",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 30
+        },
+        {
+          "format": "",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.08,
+          "channels": 41
+        }
+      ]
     },
     {
       "id": "map-explained",
@@ -3880,17 +3917,91 @@
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "map",
-      "format": "explained"
+      "format": "explained",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0.02,
+          "channels": 24
+        },
+        {
+          "format": "explained",
+          "score": 0.68,
+          "longShare": 1,
+          "smallShare": 0.2,
+          "channels": 28
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 38
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 26
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 35
+        }
+      ]
     },
     {
       "id": "world-records",
       "group": "Список из 50",
-      "en": "world records",
+      "en": "world records documentary",
       "ru": "мировые рекорды",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "world records",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.1,
+          "channels": 41
+        },
+        {
+          "format": "explained",
+          "score": 0.58,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 23
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 26
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 45
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 26
+        }
+      ]
     },
     {
       "id": "greatest-achievements",
@@ -10020,6 +10131,21 @@
       "source": "list-nov",
       "addedAt": "2026-11-26",
       "format": ""
+    },
+    {
+      "id": "boyfriend",
+      "group": "Найдено автоматом",
+      "subject": "boyfriend",
+      "format": "documentary",
+      "en": "boyfriend documentary",
+      "ru": "документальный фильм о парне",
+      "source": "auto",
+      "addedAt": "2026-12-07",
+      "foundVia": {
+        "channels": 4,
+        "lift": 8.4,
+        "medianViews": 402896
+      }
     }
   ]
 }
