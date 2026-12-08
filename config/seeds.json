@@ -4006,32 +4006,143 @@
     {
       "id": "greatest-achievements",
       "group": "Список из 50",
-      "en": "greatest achievements",
+      "en": "the truth about greatest achievements",
       "ru": "невероятные достижения",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "greatest achievements",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.82,
+          "longShare": 1,
+          "smallShare": 0.56,
+          "channels": 25
+        },
+        {
+          "format": "explained",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 34
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 16
+        },
+        {
+          "format": "the truth about",
+          "score": 1,
+          "longShare": 1,
+          "smallShare": 1,
+          "channels": 28
+        },
+        {
+          "format": "",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.08,
+          "channels": 42
+        }
+      ]
     },
     {
       "id": "greatest-rivalries",
       "group": "Список из 50",
-      "en": "greatest rivalries",
+      "en": "the truth about greatest rivalries",
       "ru": "великие противостояния",
       "source": "list50",
       "addedAt": "2026-09-11",
       "subject": "greatest rivalries",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.07,
+          "channels": 41
+        },
+        {
+          "format": "explained",
+          "score": 0.68,
+          "longShare": 1,
+          "smallShare": 0.2,
+          "channels": 39
+        },
+        {
+          "format": "full story",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.12,
+          "channels": 29
+        },
+        {
+          "format": "the truth about",
+          "score": 0.73,
+          "longShare": 1,
+          "smallShare": 0.33,
+          "channels": 9
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 40
+        }
+      ]
     },
     {
       "id": "science-facts",
       "group": "Список из 80",
-      "en": "science facts",
+      "en": "science facts full story",
       "ru": "научные факты",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "science facts",
-      "format": ""
+      "format": "full story",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 35
+        },
+        {
+          "format": "explained",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 25
+        },
+        {
+          "format": "full story",
+          "score": 0.66,
+          "longShare": 1,
+          "smallShare": 0.2,
+          "channels": 23
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 43
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 27
+        }
+      ]
     },
     {
       "id": "history-facts",
