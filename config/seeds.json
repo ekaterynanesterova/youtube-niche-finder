@@ -4147,32 +4147,143 @@
     {
       "id": "history-facts",
       "group": "Список из 80",
-      "en": "history facts",
+      "en": "the truth about history facts",
       "ru": "исторические факты",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "history facts",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 25
+        },
+        {
+          "format": "explained",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 32
+        },
+        {
+          "format": "full story",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.05,
+          "channels": 40
+        },
+        {
+          "format": "the truth about",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.18,
+          "channels": 41
+        },
+        {
+          "format": "",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.02,
+          "channels": 30
+        }
+      ]
     },
     {
       "id": "book-summary",
       "group": "Список из 80",
-      "en": "book summary",
+      "en": "book summary documentary",
       "ru": "пересказы книг",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "book summary",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 27
+        },
+        {
+          "format": "explained",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.07,
+          "channels": 26
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0.04,
+          "channels": 23
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 41
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0.07,
+          "channels": 21
+        }
+      ]
     },
     {
       "id": "film-analysis",
       "group": "Список из 80",
-      "en": "film analysis",
+      "en": "the truth about film analysis",
       "ru": "разборы фильмов",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "film analysis",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.05,
+          "channels": 26
+        },
+        {
+          "format": "explained",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.12,
+          "channels": 34
+        },
+        {
+          "format": "full story",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.11,
+          "channels": 30
+        },
+        {
+          "format": "the truth about",
+          "score": 0.73,
+          "longShare": 1,
+          "smallShare": 0.33,
+          "channels": 37
+        },
+        {
+          "format": "",
+          "score": 0.7,
+          "longShare": 1,
+          "smallShare": 0.26,
+          "channels": 36
+        }
+      ]
     },
     {
       "id": "series-breakdown",
