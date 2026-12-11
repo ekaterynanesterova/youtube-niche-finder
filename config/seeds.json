@@ -4288,32 +4288,143 @@
     {
       "id": "series-breakdown",
       "group": "Список из 80",
-      "en": "tv series breakdown",
+      "en": "tv series breakdown documentary",
       "ru": "разборы сериалов",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "tv series breakdown",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 38
+        },
+        {
+          "format": "explained",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 32
+        },
+        {
+          "format": "full story",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 28
+        },
+        {
+          "format": "the truth about",
+          "score": 0.52,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 9
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 28
+        }
+      ]
     },
     {
       "id": "game-lore",
       "group": "Список из 80",
-      "en": "game lore",
+      "en": "the truth about game lore",
       "ru": "сюжеты игр",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "game lore",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.59,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 23
+        },
+        {
+          "format": "explained",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 28
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 32
+        },
+        {
+          "format": "the truth about",
+          "score": 0.69,
+          "longShare": 1,
+          "smallShare": 0.24,
+          "channels": 35
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 30
+        }
+      ]
     },
     {
       "id": "cinematography",
       "group": "Список из 80",
-      "en": "cinematography",
+      "en": "cinematography full story",
       "ru": "киношные кадры",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "cinematography",
-      "format": ""
+      "format": "full story",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.68,
+          "longShare": 1,
+          "smallShare": 0.2,
+          "channels": 38
+        },
+        {
+          "format": "explained",
+          "score": 0.68,
+          "longShare": 1,
+          "smallShare": 0.2,
+          "channels": 36
+        },
+        {
+          "format": "full story",
+          "score": 0.73,
+          "longShare": 1,
+          "smallShare": 0.33,
+          "channels": 40
+        },
+        {
+          "format": "the truth about",
+          "score": 0.68,
+          "longShare": 1,
+          "smallShare": 0.2,
+          "channels": 49
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 37
+        }
+      ]
     },
     {
       "id": "minimalism-doc",
