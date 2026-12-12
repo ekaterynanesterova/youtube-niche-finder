@@ -4,6 +4,7 @@ import { BudgetExhausted } from './quota.js';
 import { daysBetween } from './store.js';
 import { topicShape } from './topics.js';
 import { queryKeywords } from './metrics.js';
+import { seedDropped } from './purity.js';
 
 const log = (...a) => console.log(...a);
 
@@ -130,7 +131,8 @@ export async function discover({ api, db, seeds, markets, thresholds, searchBudg
           id, seeds: [], markets: [], firstSeen: new Date().toISOString(), surveyed: null,
         });
         if (!known) brandNew++;
-        if (!ch.seeds.includes(seed.id)) ch.seeds.push(seed.id);
+        // Привязку, снятую проверкой чистоты (src/purity.js), поиск не возвращает.
+        if (!ch.seeds.includes(seed.id) && !seedDropped(ch, seed.id)) ch.seeds.push(seed.id);
         if (!ch.markets.includes(code)) ch.markets.push(code);
         if (!ch.surveyed) fresh++;
       }

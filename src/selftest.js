@@ -10,6 +10,7 @@ import { Quota as Q2 } from './quota.js';
 import { renderBrief } from './brief.js';
 import { buildQuery, splitQuery, scoreHarvest, pickFormat } from './formats.js';
 import { needFormat } from './tune.js';
+import { purifyChannelSeeds, seedDropped } from './purity.js';
 import { pullData, pushData, snapshotLocal, remoteConfigured, looksMissing } from './remote.js';
 import { buildFocus } from './focus.js';
 import { readJson, ROOT, packVideos, unpackVideos, packSeries, unpackSeries, packChannels, unpackChannels, latestBase } from './store.js';
@@ -1250,6 +1251,29 @@ check('списки служебных слов разные', stopWords('en').h
   const q2 = needFormat([...seeds,
     { id: 'e', en: 'book summary documentary', subject: 'book summary', source: 'list80', addedAt: '2026-09-11' }], 'en');
   check('темы из списков Кати подбираются, и первыми', q2[0]?.id === 'e');
+}
+
+// --- чистота привязки канала к теме ---
+// Канал, у которого космос случаен, не должен числиться космическим.
+{
+  const mk = (cid, titles) => titles.map((title, i) => [cid + i, { id: cid + i, channelId: cid, title }]);
+  const db = {
+    channels: { sp: { id: 'sp', title: 'Space', seeds: ['blackhole'] },
+                gta: { id: 'gta', title: 'Joe', seeds: ['blackhole', 'heist'] },
+                few: { id: 'few', title: 'Few', seeds: ['blackhole'] } },
+    videos: Object.fromEntries([
+      ...mk('sp', ['Black Holes Explained', 'Journey to Saturn', 'Inside a Neutron Star', 'The Size of the Universe', 'Mariana Trench', 'Ice Age']),
+      ...mk('gta', ['GTA 6 Leak', 'I Toured a Factory in China', 'Old YouTube Was Better', 'Why Black Holes Are Scary', 'My Car Collection', 'Pizza Test']),
+      ...mk('few', ['Ocean Caves', 'Deep Sea']),
+    ]),
+  };
+  const seeds = [{ id: 'blackhole', channel: 'afterlight' }, { id: 'heist' }];
+  const out = purifyChannelSeeds(db, seeds);
+  check('космический канал остаётся космическим', db.channels.sp.seeds.includes('blackhole'));
+  check('случайный канал от космоса отвязан', !db.channels.gta.seeds.includes('blackhole'));
+  check('темы без метки канала не трогаются', db.channels.gta.seeds.includes('heist'));
+  check('по двум заголовкам не судим', db.channels.few.seeds.includes('blackhole'));
+  check('снятая привязка помнит причину', seedDropped(db.channels.gta, 'blackhole') && out.length === 1);
 }
 
 console.log(failed ? `\n${failed} проверок не прошло` : '\nВсе проверки прошли');

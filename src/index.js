@@ -10,6 +10,7 @@ import { buildFocus } from './focus.js';
 import { Translator } from './translate.js';
 import { findTopics, promote } from './topics.js';
 import { tuneFormats } from './tune.js';
+import { purifyChannelSeeds } from './purity.js';
 
 // Подбор формата — улучшение, а не основа: если он упал, сбор должен идти
 // дальше. Терять сутки данных из-за необязательного шага нельзя.
@@ -145,6 +146,15 @@ if (!metricsOnly) {
       console.log(`Опорный срез добавлен (прошлому было ${Math.round(baselineAge)} дн, всего срезов ${bases.length + 1})`);
     }
   } finally {
+    // Канал, попавший в тему случайным роликом, от неё отвязывается: иначе
+    // в кандидаты AFTERLIGHT шли Доггерленд, Марианская впадина и GTA6.
+    const dropped = purifyChannelSeeds(db, seeds);
+    if (dropped.length) {
+      const by = {};
+      for (const d of dropped) by[d.seed] = (by[d.seed] ?? 0) + 1;
+      console.log(`Чистота тем: снято ${dropped.length} привязок каналов — `
+        + Object.entries(by).map(([k, n]) => `${k} ${n}`).join(', '));
+    }
     // Что успели собрать — сохраняем, даже если прогон упал на полпути.
     // Иначе одна ошибка стоит суток квоты: юниты потрачены, данных нет.
     db.state.runs = [...(db.state.runs ?? []).slice(-29), {
