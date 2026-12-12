@@ -4429,32 +4429,143 @@
     {
       "id": "minimalism-doc",
       "group": "Список из 80",
-      "en": "minimalism",
+      "en": "minimalism explained",
       "ru": "минимализм",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "minimalism",
-      "format": ""
+      "format": "explained",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.05,
+          "channels": 40
+        },
+        {
+          "format": "explained",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.18,
+          "channels": 44
+        },
+        {
+          "format": "full story",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.13,
+          "channels": 33
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 47
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 41
+        }
+      ]
     },
     {
       "id": "street-food-doc",
       "group": "Список из 80",
-      "en": "street food",
+      "en": "the truth about street food",
       "ru": "уличная еда",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "street food",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.58,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 21
+        },
+        {
+          "format": "explained",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 33
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 26
+        },
+        {
+          "format": "the truth about",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.11,
+          "channels": 42
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 24
+        }
+      ]
     },
     {
       "id": "village-life",
       "group": "Список из 80",
-      "en": "village life",
+      "en": "the truth about village life",
       "ru": "жизнь в деревне",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "village life",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 33
+        },
+        {
+          "format": "explained",
+          "score": 0.72,
+          "longShare": 1,
+          "smallShare": 0.3,
+          "channels": 37
+        },
+        {
+          "format": "full story",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 40
+        },
+        {
+          "format": "the truth about",
+          "score": 0.78,
+          "longShare": 1,
+          "smallShare": 0.44,
+          "channels": 31
+        },
+        {
+          "format": "",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.04,
+          "channels": 34
+        }
+      ]
     },
     {
       "id": "unusual-food",
