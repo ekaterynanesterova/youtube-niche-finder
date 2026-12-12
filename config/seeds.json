@@ -4610,22 +4610,96 @@
     {
       "id": "unusual-food",
       "group": "Список из 80",
-      "en": "unusual food",
+      "en": "unusual food explained",
       "ru": "необычная еда",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "unusual food",
-      "format": ""
+      "format": "explained",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.19,
+          "channels": 22
+        },
+        {
+          "format": "explained",
+          "score": 0.73,
+          "longShare": 1,
+          "smallShare": 0.33,
+          "channels": 16
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 18
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 24
+        },
+        {
+          "format": "",
+          "score": 0.56,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 20
+        }
+      ]
     },
     {
       "id": "tourist-places",
       "group": "Список из 80",
-      "en": "tourist places",
+      "en": "tourist places documentary",
       "ru": "туристические места",
       "source": "list80",
       "addedAt": "2026-09-11",
       "subject": "tourist places",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.14,
+          "channels": 22
+        },
+        {
+          "format": "explained",
+          "score": 0.68,
+          "longShare": 1,
+          "smallShare": 0.2,
+          "channels": 46
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 29
+        },
+        {
+          "format": "the truth about",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.17,
+          "channels": 34
+        },
+        {
+          "format": "",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.04,
+          "channels": 29
+        }
+      ]
     },
     {
       "id": "real-life",
@@ -10381,11 +10455,48 @@
       "id": "plane-crash",
       "group": "Расширение: ноябрь",
       "subject": "plane crash",
-      "en": "plane crash",
+      "en": "plane crash documentary",
       "ru": "авиакатастрофы",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.58,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 23
+        },
+        {
+          "format": "explained",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.02,
+          "channels": 25
+        },
+        {
+          "format": "full story",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.05,
+          "channels": 29
+        },
+        {
+          "format": "the truth about",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.07,
+          "channels": 34
+        },
+        {
+          "format": "",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 29
+        }
+      ]
     },
     {
       "id": "shipwreck",
