@@ -10643,31 +10643,142 @@
       "id": "cults",
       "group": "Расширение: ноябрь",
       "subject": "cults",
-      "en": "cults",
+      "en": "cults documentary",
       "ru": "секты",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 35
+        },
+        {
+          "format": "explained",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 35
+        },
+        {
+          "format": "full story",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.04,
+          "channels": 35
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 38
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 39
+        }
+      ]
     },
     {
       "id": "biblical-archaeology",
       "group": "Расширение: ноябрь",
       "subject": "biblical archaeology",
-      "en": "biblical archaeology",
+      "en": "biblical archaeology explained",
       "ru": "библейская археология",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "explained",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.56,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 20
+        },
+        {
+          "format": "explained",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 30
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 27
+        },
+        {
+          "format": "the truth about",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.06,
+          "channels": 26
+        },
+        {
+          "format": "",
+          "score": 0.59,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 24
+        }
+      ]
     },
     {
       "id": "greek-mythology",
       "group": "Расширение: ноябрь",
       "subject": "greek mythology",
-      "en": "greek mythology",
+      "en": "greek mythology documentary",
       "ru": "греческие мифы",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 30
+        },
+        {
+          "format": "explained",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.05,
+          "channels": 34
+        },
+        {
+          "format": "full story",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.04,
+          "channels": 33
+        },
+        {
+          "format": "the truth about",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.1,
+          "channels": 36
+        },
+        {
+          "format": "",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.05,
+          "channels": 31
+        }
+      ]
     },
     {
       "id": "norse-mythology",
