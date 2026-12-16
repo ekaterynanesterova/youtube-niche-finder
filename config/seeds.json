@@ -10925,31 +10925,142 @@
       "id": "roman-empire",
       "group": "Расширение: ноябрь",
       "subject": "roman empire",
-      "en": "roman empire",
+      "en": "roman empire documentary",
       "ru": "Римская империя",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.02,
+          "channels": 25
+        },
+        {
+          "format": "explained",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.06,
+          "channels": 39
+        },
+        {
+          "format": "full story",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.02,
+          "channels": 29
+        },
+        {
+          "format": "the truth about",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.09,
+          "channels": 36
+        },
+        {
+          "format": "",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 40
+        }
+      ]
     },
     {
       "id": "maya-aztec",
       "group": "Расширение: ноябрь",
       "subject": "maya civilization",
-      "en": "maya civilization",
+      "en": "maya civilization explained",
       "ru": "майя",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "explained",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 37
+        },
+        {
+          "format": "explained",
+          "score": 0.69,
+          "longShare": 1,
+          "smallShare": 0.21,
+          "channels": 43
+        },
+        {
+          "format": "full story",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.06,
+          "channels": 34
+        },
+        {
+          "format": "the truth about",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.06,
+          "channels": 36
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 38
+        }
+      ]
     },
     {
       "id": "samurai",
       "group": "Расширение: ноябрь",
       "subject": "samurai history",
-      "en": "samurai history",
+      "en": "the truth about samurai history",
       "ru": "самураи",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.04,
+          "channels": 41
+        },
+        {
+          "format": "explained",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.17,
+          "channels": 41
+        },
+        {
+          "format": "full story",
+          "score": 0.66,
+          "longShare": 1,
+          "smallShare": 0.15,
+          "channels": 40
+        },
+        {
+          "format": "the truth about",
+          "score": 0.75,
+          "longShare": 1,
+          "smallShare": 0.38,
+          "channels": 47
+        },
+        {
+          "format": "",
+          "score": 0.66,
+          "longShare": 1,
+          "smallShare": 0.14,
+          "channels": 41
+        }
+      ]
     },
     {
       "id": "pirates",
@@ -11271,6 +11382,21 @@
       "channel": "earth",
       "source": "manual",
       "addedAt": "2026-12-12"
+    },
+    {
+      "id": "hackman-s-secret-tunnel",
+      "group": "Найдено автоматом",
+      "subject": "hackman’s secret tunnel",
+      "format": "documentary",
+      "en": "hackman’s secret tunnel documentary",
+      "ru": "Документальный фильм о секретном туннеле Хэкмана",
+      "source": "auto",
+      "addedAt": "2026-12-16",
+      "foundVia": {
+        "channels": 8,
+        "lift": 4.4,
+        "medianViews": 86123
+      }
     }
   ]
 }
