@@ -11066,31 +11066,142 @@
       "id": "pirates",
       "group": "Расширение: ноябрь",
       "subject": "pirates history",
-      "en": "pirates history",
+      "en": "pirates history explained",
       "ru": "пираты",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "explained",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 34
+        },
+        {
+          "format": "explained",
+          "score": 0.69,
+          "longShare": 1,
+          "smallShare": 0.22,
+          "channels": 43
+        },
+        {
+          "format": "full story",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.1,
+          "channels": 41
+        },
+        {
+          "format": "the truth about",
+          "score": 0.7,
+          "longShare": 1,
+          "smallShare": 0.24,
+          "channels": 34
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 41
+        }
+      ]
     },
     {
       "id": "vikings",
       "group": "Расширение: ноябрь",
       "subject": "vikings",
-      "en": "vikings",
+      "en": "the truth about vikings",
       "ru": "викинги",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 34
+        },
+        {
+          "format": "explained",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.12,
+          "channels": 36
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 36
+        },
+        {
+          "format": "the truth about",
+          "score": 0.68,
+          "longShare": 1,
+          "smallShare": 0.2,
+          "channels": 45
+        },
+        {
+          "format": "",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.1,
+          "channels": 36
+        }
+      ]
     },
     {
       "id": "nuclear-disaster",
       "group": "Расширение: ноябрь",
       "subject": "nuclear disaster",
-      "en": "nuclear disaster",
+      "en": "the truth about nuclear disaster",
       "ru": "ядерные катастрофы",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 38
+        },
+        {
+          "format": "explained",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 35
+        },
+        {
+          "format": "full story",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.12,
+          "channels": 36
+        },
+        {
+          "format": "the truth about",
+          "score": 0.69,
+          "longShare": 1,
+          "smallShare": 0.23,
+          "channels": 36
+        },
+        {
+          "format": "",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 36
+        }
+      ]
     },
     {
       "id": "submarine",
@@ -11396,6 +11507,36 @@
         "channels": 8,
         "lift": 4.4,
         "medianViews": 86123
+      }
+    },
+    {
+      "id": "gene-hackman-s-secret",
+      "group": "Найдено автоматом",
+      "subject": "gene hackman’s secret",
+      "format": "documentary",
+      "en": "gene hackman’s secret documentary",
+      "ru": "Секретный документальный фильм Джина Хэкмена",
+      "source": "auto",
+      "addedAt": "2026-12-17",
+      "foundVia": {
+        "channels": 9,
+        "lift": 4.5,
+        "medianViews": 81252
+      }
+    },
+    {
+      "id": "inside-gene",
+      "group": "Найдено автоматом",
+      "subject": "inside gene",
+      "format": "documentary",
+      "en": "inside gene documentary",
+      "ru": "документальный фильм «Внутри гена»",
+      "source": "auto",
+      "addedAt": "2026-12-17",
+      "foundVia": {
+        "channels": 8,
+        "lift": 4.5,
+        "medianViews": 80274
       }
     }
   ]
