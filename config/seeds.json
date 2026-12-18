@@ -11207,31 +11207,142 @@
       "id": "submarine",
       "group": "Расширение: ноябрь",
       "subject": "submarine",
-      "en": "submarine",
+      "en": "the truth about submarine",
       "ru": "подводные лодки",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "the truth about",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 44
+        },
+        {
+          "format": "explained",
+          "score": 0.66,
+          "longShare": 1,
+          "smallShare": 0.15,
+          "channels": 42
+        },
+        {
+          "format": "full story",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.06,
+          "channels": 47
+        },
+        {
+          "format": "the truth about",
+          "score": 0.73,
+          "longShare": 1,
+          "smallShare": 0.33,
+          "channels": 45
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 44
+        }
+      ]
     },
     {
       "id": "economics",
       "group": "Расширение: ноябрь",
       "subject": "economics",
-      "en": "economics",
+      "en": "economics documentary",
       "ru": "экономика простым языком",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 28
+        },
+        {
+          "format": "explained",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 32
+        },
+        {
+          "format": "full story",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.04,
+          "channels": 31
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 46
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 32
+        }
+      ]
     },
     {
       "id": "geography",
       "group": "Расширение: ноябрь",
       "subject": "geography",
-      "en": "geography",
+      "en": "geography documentary",
       "ru": "география: почему страны такие",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.59,
+          "longShare": 1,
+          "smallShare": 0.02,
+          "channels": 23
+        },
+        {
+          "format": "explained",
+          "score": 0.53,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 16
+        },
+        {
+          "format": "full story",
+          "score": 0.55,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 19
+        },
+        {
+          "format": "the truth about",
+          "score": 0.57,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 21
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 27
+        }
+      ]
     },
     {
       "id": "brand-history",
