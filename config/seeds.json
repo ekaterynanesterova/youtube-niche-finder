@@ -11348,31 +11348,142 @@
       "id": "brand-history",
       "group": "Расширение: ноябрь",
       "subject": "history of brands",
-      "en": "history of brands",
+      "en": "history of brands full story",
       "ru": "история брендов",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "full story",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.17,
+          "channels": 27
+        },
+        {
+          "format": "explained",
+          "score": 0.8,
+          "longShare": 1,
+          "smallShare": 0.5,
+          "channels": 17
+        },
+        {
+          "format": "full story",
+          "score": 0.9,
+          "longShare": 1,
+          "smallShare": 0.75,
+          "channels": 38
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 17
+        },
+        {
+          "format": "",
+          "score": 0.73,
+          "longShare": 1,
+          "smallShare": 0.32,
+          "channels": 37
+        }
+      ]
     },
     {
       "id": "car-history",
       "group": "Расширение: ноябрь",
       "subject": "automotive history",
-      "en": "automotive history",
+      "en": "automotive history full story",
       "ru": "история автомобилей",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "full story",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 26
+        },
+        {
+          "format": "explained",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.08,
+          "channels": 46
+        },
+        {
+          "format": "full story",
+          "score": 0.66,
+          "longShare": 1,
+          "smallShare": 0.15,
+          "channels": 38
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 19
+        },
+        {
+          "format": "",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.05,
+          "channels": 32
+        }
+      ]
     },
     {
       "id": "weird-animals",
       "group": "Расширение: ноябрь",
       "subject": "weird animals",
-      "en": "weird animals",
+      "en": "weird animals explained",
       "ru": "странные животные",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "explained",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.02,
+          "channels": 33
+        },
+        {
+          "format": "explained",
+          "score": 0.75,
+          "longShare": 1,
+          "smallShare": 0.38,
+          "channels": 33
+        },
+        {
+          "format": "full story",
+          "score": 0.7,
+          "longShare": 1,
+          "smallShare": 0.25,
+          "channels": 41
+        },
+        {
+          "format": "the truth about",
+          "score": 0.68,
+          "longShare": 1,
+          "smallShare": 0.2,
+          "channels": 17
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 34
+        }
+      ]
     },
     {
       "id": "true-crime-cases",
