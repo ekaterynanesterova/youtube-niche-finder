@@ -11489,21 +11489,95 @@
       "id": "true-crime-cases",
       "group": "Расширение: ноябрь",
       "subject": "true crime cases",
-      "en": "true crime cases",
+      "en": "true crime cases documentary",
       "ru": "реальные преступления",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.58,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 23
+        },
+        {
+          "format": "explained",
+          "score": 0.58,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 22
+        },
+        {
+          "format": "full story",
+          "score": 0.57,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 21
+        },
+        {
+          "format": "the truth about",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.02,
+          "channels": 28
+        },
+        {
+          "format": "",
+          "score": 0.58,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 23
+        }
+      ]
     },
     {
       "id": "megaprojects",
       "group": "Расширение: ноябрь",
       "subject": "megaprojects",
-      "en": "megaprojects",
+      "en": "megaprojects documentary",
       "ru": "мегапроекты",
       "source": "list-nov",
       "addedAt": "2026-11-26",
-      "format": ""
+      "format": "documentary",
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.09,
+          "channels": 21
+        },
+        {
+          "format": "explained",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.13,
+          "channels": 15
+        },
+        {
+          "format": "full story",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.13,
+          "channels": 8
+        },
+        {
+          "format": "the truth about",
+          "score": 0.8,
+          "longShare": 1,
+          "smallShare": 0.5,
+          "channels": 9
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0.05,
+          "channels": 22
+        }
+      ]
     },
     {
       "id": "boyfriend",
@@ -11744,7 +11818,44 @@
         "channels": 9,
         "lift": 4.5,
         "medianViews": 81252
-      }
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.93,
+          "longShare": 1,
+          "smallShare": 0.83,
+          "channels": 29
+        },
+        {
+          "format": "explained",
+          "score": 0.94,
+          "longShare": 1,
+          "smallShare": 0.85,
+          "channels": 34
+        },
+        {
+          "format": "full story",
+          "score": 0.94,
+          "longShare": 1,
+          "smallShare": 0.85,
+          "channels": 32
+        },
+        {
+          "format": "the truth about",
+          "score": 0.93,
+          "longShare": 1,
+          "smallShare": 0.83,
+          "channels": 33
+        },
+        {
+          "format": "",
+          "score": 0.95,
+          "longShare": 1,
+          "smallShare": 0.87,
+          "channels": 32
+        }
+      ]
     },
     {
       "id": "inside-gene",
