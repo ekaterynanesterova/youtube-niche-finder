@@ -11592,7 +11592,44 @@
         "channels": 4,
         "lift": 8.4,
         "medianViews": 402896
-      }
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 32
+        },
+        {
+          "format": "explained",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.08,
+          "channels": 40
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 37
+        },
+        {
+          "format": "the truth about",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.06,
+          "channels": 42
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 35
+        }
+      ]
     },
     {
       "id": "artemis",
@@ -11803,7 +11840,44 @@
         "channels": 8,
         "lift": 4.4,
         "medianViews": 86123
-      }
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.94,
+          "longShare": 1,
+          "smallShare": 0.85,
+          "channels": 31
+        },
+        {
+          "format": "explained",
+          "score": 0.94,
+          "longShare": 1,
+          "smallShare": 0.86,
+          "channels": 35
+        },
+        {
+          "format": "full story",
+          "score": 0.93,
+          "longShare": 1,
+          "smallShare": 0.83,
+          "channels": 31
+        },
+        {
+          "format": "the truth about",
+          "score": 0.92,
+          "longShare": 1,
+          "smallShare": 0.79,
+          "channels": 35
+        },
+        {
+          "format": "",
+          "score": 0.93,
+          "longShare": 1,
+          "smallShare": 0.82,
+          "channels": 32
+        }
+      ]
     },
     {
       "id": "gene-hackman-s-secret",
@@ -11870,6 +11944,58 @@
         "channels": 8,
         "lift": 4.5,
         "medianViews": 80274
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.9,
+          "longShare": 1,
+          "smallShare": 0.75,
+          "channels": 38
+        },
+        {
+          "format": "explained",
+          "score": 0.84,
+          "longShare": 1,
+          "smallShare": 0.6,
+          "channels": 12
+        },
+        {
+          "format": "full story",
+          "score": 0.84,
+          "longShare": 1,
+          "smallShare": 0.59,
+          "channels": 29
+        },
+        {
+          "format": "the truth about",
+          "score": 0.91,
+          "longShare": 1,
+          "smallShare": 0.78,
+          "channels": 15
+        },
+        {
+          "format": "",
+          "score": 0.9,
+          "longShare": 1,
+          "smallShare": 0.74,
+          "channels": 33
+        }
+      ]
+    },
+    {
+      "id": "wild-boars",
+      "group": "Найдено автоматом",
+      "subject": "wild boars",
+      "format": "documentary",
+      "en": "wild boars documentary",
+      "ru": "документальный фильм о диких кабанах",
+      "source": "auto",
+      "addedAt": "2026-12-21",
+      "foundVia": {
+        "channels": 9,
+        "lift": 4.3,
+        "medianViews": 76444.5
       }
     }
   ]
