@@ -11987,8 +11987,8 @@
       "id": "wild-boars",
       "group": "Найдено автоматом",
       "subject": "wild boars",
-      "format": "documentary",
-      "en": "wild boars documentary",
+      "format": "explained",
+      "en": "wild boars explained",
       "ru": "документальный фильм о диких кабанах",
       "source": "auto",
       "addedAt": "2026-12-21",
@@ -11996,6 +11996,73 @@
         "channels": 9,
         "lift": 4.3,
         "medianViews": 76444.5
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.17,
+          "channels": 36
+        },
+        {
+          "format": "explained",
+          "score": 0.89,
+          "longShare": 1,
+          "smallShare": 0.71,
+          "channels": 36
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 32
+        },
+        {
+          "format": "the truth about",
+          "score": 0.8,
+          "longShare": 1,
+          "smallShare": 0.5,
+          "channels": 14
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 36
+        }
+      ]
+    },
+    {
+      "id": "undercover-cop",
+      "group": "Найдено автоматом",
+      "subject": "undercover cop",
+      "format": "documentary",
+      "en": "undercover cop documentary",
+      "ru": null,
+      "source": "auto",
+      "addedAt": "2026-12-22",
+      "foundVia": {
+        "channels": 3,
+        "lift": 9.7,
+        "medianViews": 430323
+      }
+    },
+    {
+      "id": "new-predator",
+      "group": "Найдено автоматом",
+      "subject": "new predator",
+      "format": "documentary",
+      "en": "new predator documentary",
+      "ru": null,
+      "source": "auto",
+      "addedAt": "2026-12-22",
+      "foundVia": {
+        "channels": 10,
+        "lift": 3.6,
+        "medianViews": 102891
       }
     }
   ]
