@@ -12048,7 +12048,44 @@
         "channels": 3,
         "lift": 9.7,
         "medianViews": 430323
-      }
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 34
+        },
+        {
+          "format": "explained",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.13,
+          "channels": 43
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 38
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 29
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 40
+        }
+      ]
     },
     {
       "id": "new-predator",
@@ -12063,6 +12100,58 @@
         "channels": 10,
         "lift": 3.6,
         "medianViews": 102891
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.18,
+          "channels": 32
+        },
+        {
+          "format": "explained",
+          "score": 0.69,
+          "longShare": 1,
+          "smallShare": 0.23,
+          "channels": 35
+        },
+        {
+          "format": "full story",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.12,
+          "channels": 47
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 8
+        },
+        {
+          "format": "",
+          "score": 0.66,
+          "longShare": 1,
+          "smallShare": 0.14,
+          "channels": 40
+        }
+      ]
+    },
+    {
+      "id": "identity",
+      "group": "Найдено автоматом",
+      "subject": "identity",
+      "format": "documentary",
+      "en": "identity documentary",
+      "ru": "документальный фильм об идентичности",
+      "source": "auto",
+      "addedAt": "2026-12-23",
+      "foundVia": {
+        "channels": 3,
+        "lift": 8.5,
+        "medianViews": 25932
       }
     }
   ]
