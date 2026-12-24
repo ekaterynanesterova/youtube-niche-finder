@@ -12143,8 +12143,8 @@
       "id": "identity",
       "group": "Найдено автоматом",
       "subject": "identity",
-      "format": "documentary",
-      "en": "identity documentary",
+      "format": "the truth about",
+      "en": "the truth about identity",
       "ru": "документальный фильм об идентичности",
       "source": "auto",
       "addedAt": "2026-12-23",
@@ -12152,6 +12152,73 @@
         "channels": 3,
         "lift": 8.5,
         "medianViews": 25932
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 36
+        },
+        {
+          "format": "explained",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.06,
+          "channels": 42
+        },
+        {
+          "format": "full story",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.08,
+          "channels": 46
+        },
+        {
+          "format": "the truth about",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.17,
+          "channels": 43
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 46
+        }
+      ]
+    },
+    {
+      "id": "ron",
+      "group": "Найдено автоматом",
+      "subject": "ron",
+      "format": "documentary",
+      "en": "ron documentary",
+      "ru": null,
+      "source": "auto",
+      "addedAt": "2026-12-24",
+      "foundVia": {
+        "channels": 3,
+        "lift": 10.9,
+        "medianViews": 48748
+      }
+    },
+    {
+      "id": "nature-animal",
+      "group": "Найдено автоматом",
+      "subject": "nature animal",
+      "format": "documentary",
+      "en": "nature animal documentary",
+      "ru": null,
+      "source": "auto",
+      "addedAt": "2026-12-24",
+      "foundVia": {
+        "channels": 16,
+        "lift": 2.5,
+        "medianViews": 318354.5
       }
     }
   ]
