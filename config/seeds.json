@@ -12195,8 +12195,8 @@
       "id": "ron",
       "group": "Найдено автоматом",
       "subject": "ron",
-      "format": "documentary",
-      "en": "ron documentary",
+      "format": "explained",
+      "en": "ron explained",
       "ru": null,
       "source": "auto",
       "addedAt": "2026-12-24",
@@ -12204,14 +12204,51 @@
         "channels": 3,
         "lift": 10.9,
         "medianViews": 48748
-      }
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 44
+        },
+        {
+          "format": "explained",
+          "score": 0.72,
+          "longShare": 1,
+          "smallShare": 0.3,
+          "channels": 47
+        },
+        {
+          "format": "full story",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.08,
+          "channels": 40
+        },
+        {
+          "format": "the truth about",
+          "score": 0.69,
+          "longShare": 1,
+          "smallShare": 0.23,
+          "channels": 47
+        },
+        {
+          "format": "",
+          "score": 0.74,
+          "longShare": 1,
+          "smallShare": 0.5,
+          "channels": 18
+        }
+      ]
     },
     {
       "id": "nature-animal",
       "group": "Найдено автоматом",
       "subject": "nature animal",
-      "format": "documentary",
-      "en": "nature animal documentary",
+      "format": "the truth about",
+      "en": "the truth about nature animal",
       "ru": null,
       "source": "auto",
       "addedAt": "2026-12-24",
@@ -12219,7 +12256,44 @@
         "channels": 16,
         "lift": 2.5,
         "medianViews": 318354.5
-      }
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.07,
+          "channels": 23
+        },
+        {
+          "format": "explained",
+          "score": 0.72,
+          "longShare": 1,
+          "smallShare": 0.3,
+          "channels": 30
+        },
+        {
+          "format": "full story",
+          "score": 0.74,
+          "longShare": 1,
+          "smallShare": 0.37,
+          "channels": 24
+        },
+        {
+          "format": "the truth about",
+          "score": 0.98,
+          "longShare": 1,
+          "smallShare": 0.95,
+          "channels": 25
+        },
+        {
+          "format": "",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.06,
+          "channels": 32
+        }
+      ]
     }
   ]
 }
