@@ -12294,6 +12294,21 @@
           "channels": 32
         }
       ]
+    },
+    {
+      "id": "carriers",
+      "group": "Найдено автоматом",
+      "subject": "carriers",
+      "format": "documentary",
+      "en": "carriers documentary",
+      "ru": "документальный фильм о перевозчиках",
+      "source": "auto",
+      "addedAt": "2026-12-26",
+      "foundVia": {
+        "channels": 3,
+        "lift": 8.1,
+        "medianViews": 58748.5
+      }
     }
   ]
 }
