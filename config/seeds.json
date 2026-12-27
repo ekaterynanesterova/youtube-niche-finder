@@ -12299,8 +12299,8 @@
       "id": "carriers",
       "group": "Найдено автоматом",
       "subject": "carriers",
-      "format": "documentary",
-      "en": "carriers documentary",
+      "format": "full story",
+      "en": "carriers full story",
       "ru": "документальный фильм о перевозчиках",
       "source": "auto",
       "addedAt": "2026-12-26",
@@ -12308,6 +12308,73 @@
         "channels": 3,
         "lift": 8.1,
         "medianViews": 58748.5
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.68,
+          "longShare": 1,
+          "smallShare": 0.19,
+          "channels": 38
+        },
+        {
+          "format": "explained",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.06,
+          "channels": 44
+        },
+        {
+          "format": "full story",
+          "score": 0.78,
+          "longShare": 1,
+          "smallShare": 0.44,
+          "channels": 46
+        },
+        {
+          "format": "the truth about",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.17,
+          "channels": 47
+        },
+        {
+          "format": "",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.05,
+          "channels": 40
+        }
+      ]
+    },
+    {
+      "id": "absolute",
+      "group": "Найдено автоматом",
+      "subject": "absolute",
+      "format": "documentary",
+      "en": "absolute documentary",
+      "ru": "абсолютное документальное кино",
+      "source": "auto",
+      "addedAt": "2026-12-27",
+      "foundVia": {
+        "channels": 4,
+        "lift": 10.7,
+        "medianViews": 51695
+      }
+    },
+    {
+      "id": "too-late",
+      "group": "Найдено автоматом",
+      "subject": "too late",
+      "format": "documentary",
+      "en": "too late documentary",
+      "ru": "Документальный фильм «Слишком поздно»",
+      "source": "auto",
+      "addedAt": "2026-12-27",
+      "foundVia": {
+        "channels": 3,
+        "lift": 4.5,
+        "medianViews": 136739
       }
     }
   ]
