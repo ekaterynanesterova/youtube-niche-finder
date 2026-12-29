@@ -1,6 +1,6 @@
 # Космос и планетология: что показывают собранные данные
 
-Собрано автоматически 28.12.2026, 19:14:14 по берлинскому времени. Пересобирается командой `node tools/space-report.mjs > docs/космос-afterlight.md`.
+Собрано автоматически 29.12.2026, 17:12:30 по берлинскому времени. Пересобирается командой `node tools/space-report.mjs > docs/космос-afterlight.md`.
 
 ## 1. Что это за база
 
@@ -8,9 +8,9 @@
 
 | | |
 |---|---|
-| Каналов в базе | 22 558 |
-| Роликов в базе | 440 431 |
-| Из них с космосом в заголовке | 31 545 |
+| Каналов в базе | 22 667 |
+| Роликов в базе | 446 057 |
+| Из них с космосом в заголовке | 31 733 |
 | Ежедневных срезов просмотров | 90 |
 | Прогонов сбора | 30 |
 
@@ -31,70 +31,70 @@
 
 | Ниша | Каналов | Свежих роликов | ≥20к | ≥100к | Лучший | Коридор новичка | Типичная длина |
 |---|---|---|---|---|---|---|---|
-| **space documentary**<br><sub>документалки о космосе</sub> | 492 | 393 | 51 | 20 | 853 346 | 53 – 1 336 | 60 мин |
-| **spacex starship**<br><sub>Starship</sub> | 4 | 22 | 4 | 3 | 853 346 | — | 16 мин |
-| **james webb telescope**<br><sub>телескоп Джеймс Уэбб</sub> | 42 | 15 | 3 | 2 | 222 039 | — | 24 мин |
-| **black hole documentary**<br><sub>чёрные дыры</sub> | 156 | 47 | 1 | 1 | 129 870 | 25 – 166 | 53 мин |
-| **solar system explained**<br><sub>Солнечная система</sub> | 143 | 45 | 3 | 1 | 284 839 | 40 – 285 | 30 мин |
-| **exoplanets documentary**<br><sub>экзопланеты</sub> | 11 | 2 | 0 | 0 | — | — | 46 мин |
+| **space documentary**<br><sub>документалки о космосе</sub> | 494 | 408 | 51 | 20 | 853 424 | 48 – 1 095 | 60 мин |
+| **james webb telescope**<br><sub>телескоп Джеймс Уэбб</sub> | 42 | 15 | 4 | 3 | 459 690 | — | 24 мин |
+| **spacex starship**<br><sub>Starship</sub> | 4 | 22 | 4 | 3 | 853 424 | — | 16 мин |
+| **black hole documentary**<br><sub>чёрные дыры</sub> | 156 | 53 | 2 | 2 | 180 738 | 25 – 166 | 51 мин |
+| **solar system explained**<br><sub>Солнечная система</sub> | 144 | 51 | 3 | 1 | 292 834 | 41 – 361 | 30 мин |
+| **galaxies documentary**<br><sub>галактики</sub> | 63 | 23 | 1 | 1 | 718 370 | — | 120 мин |
+| **exoplanets documentary**<br><sub>экзопланеты</sub> | 11 | 3 | 0 | 0 | — | — | 46 мин |
 | **space missions documentary**<br><sub>космические миссии</sub> | 2 | 1 | 0 | 0 | — | — | 60 мин |
 | **future of earth documentary**<br><sub>будущее Земли</sub> | 6 | 5 | 0 | 0 | — | — | 60 мин |
-| **space to fall asleep to**<br><sub>космос для засыпания</sub> | 41 | 28 | 0 | 0 | 603 | — | 196 мин |
+| **space to fall asleep to**<br><sub>космос для засыпания</sub> | 42 | 39 | 0 | 0 | 992 | 8 – 155 | 196 мин |
 | **relaxing universe documentary**<br><sub>расслабляющее о Вселенной</sub> | 14 | 5 | 0 | 0 | — | — | 120 мин |
-| **calm science documentary sleep**<br><sub>спокойная наука на ночь</sub> | 8 | 25 | 0 | 0 | 447 | 34 – 134 | — |
-| **space ambience sleep**<br><sub>космический эмбиент для сна</sub> | 18 | 50 | 0 | 0 | 3 126 | — | 688 мин |
+| **calm science documentary sleep**<br><sub>спокойная наука на ночь</sub> | 8 | 24 | 0 | 0 | 448 | — | — |
+| **space ambience sleep**<br><sub>космический эмбиент для сна</sub> | 18 | 51 | 0 | 0 | 3 128 | — | 688 мин |
 | **nasa discovery explained**<br><sub>открытия NASA</sub> | 7 | 8 | 0 | 0 | — | — | 23 мин |
-| **galaxies documentary**<br><sub>галактики</sub> | 63 | 22 | 0 | 0 | 4 467 | — | 120 мин |
 
 Те же ниши по деньгам и по тому, сколько там станочных каналов:
 
 | Ниша | Зарабатывают сейчас | Из них темп держат | Медиана $/мес | Каналов по шаблону |
 |---|---|---|---|---|
-| space documentary | 9 | 7 | $4 944 | 5% из 478 |
-| spacex starship | 1 | 1 | $4 944 | — |
-| james webb telescope | 3 | 1 | $4 944 | 0% из 42 |
+| space documentary | 10 | 7 | $5 334 | 5% из 480 |
+| james webb telescope | 3 | 1 | $5 334 | 0% из 42 |
+| spacex starship | 1 | 1 | $5 334 | — |
 | black hole documentary | 2 | 0 | — | 3% из 156 |
-| solar system explained | 5 | 3 | $2 549 | 1% из 142 |
+| solar system explained | 5 | 3 | $2 702 | 1% из 143 |
+| galaxies documentary | 1 | 0 | — | 6% из 63 |
 | exoplanets documentary | 1 | 0 | — | 9% из 11 |
 | space missions documentary | 0 | 0 | — | — |
 | future of earth documentary | 0 | 0 | — | 0% из 6 |
-| space to fall asleep to | 0 | 0 | — | 15% из 39 |
+| space to fall asleep to | 0 | 0 | — | 15% из 40 |
 | relaxing universe documentary | 0 | 0 | — | 36% из 14 |
 | calm science documentary sleep | 0 | 0 | — | 14% из 7 |
 | space ambience sleep | 0 | 0 | — | 29% из 17 |
-| nasa discovery explained | 2 | 1 | $4 944 | 0% из 6 |
-| galaxies documentary | 1 | 0 | — | 6% из 63 |
+| nasa discovery explained | 2 | 1 | $5 334 | 0% из 6 |
 
 «Зарабатывают сейчас» — по просмотрам, реально набранным за две недели между срезами, а не по накопленным за всё время. «Каналов по шаблону» — доля каналов, у которых заголовки сидят в одной рамке, хронометраж один и тот же, в названиях порядковые номера и поток больше четырёх роликов в неделю. С 2025 года YouTube снимает за такое монетизацию. **Ниша с высокой долей таких каналов для нас закрыта, какие бы там ни были просмотры.**
 
 ### Достаётся ли это каналу без аудитории
 
-Из 16 417 космических роликов, выпущенных за последний год каналами меньше 50 тысяч подписчиков, планку в 100 тысяч просмотров взяли 304 — это 1.9%. Отношение просмотров к подписчикам по всей космической выборке: медиана 0.22. То есть типичный ролик собирает около пятой части числа подписчиков канала, и потому редкие выбросы здесь важнее медианы.
+Из 16 497 космических роликов, выпущенных за последний год каналами меньше 50 тысяч подписчиков, планку в 100 тысяч просмотров взяли 302 — это 1.8%. Отношение просмотров к подписчикам по всей космической выборке: медиана 0.22. То есть типичный ролик собирает около пятой части числа подписчиков канала, и потому редкие выбросы здесь важнее медианы.
 
 Двадцать самых крупных попаданий у маленьких каналов — это и есть образцы того, что имеет смысл разбирать:
 
 | Ролик | Канал | Подписчиков | Просмотров | Длина | Возраст |
 |---|---|---|---|---|---|
-| [Nature’s Most Extraordinary Moments In 4K   A Perfect Planet   BBC Earth Relax](https://youtu.be/awd9QeAiQGA) | BBC Earth Relax | 30 100 | 4 056 440 | 20 мин | 319 дн |
-| [The 2011 Jupiter Incident, Explained](https://youtu.be/-UbdqzC3cEQ) | Ivan Kuria | 10 300 | 2 385 194 | 11 мин | 35 дн |
-| [Every Type Of Black Hole Explained in 11 Minutes](https://youtu.be/GprjiFSsLOI) | Bluntly Explained | 47 800 | 1 932 318 | 11 мин | 223 дн |
-| [My Soundscape for Sleeping at the Edge of the Universe](https://youtu.be/fsxvm6W4EoY) | Polarity Ambient | 11 000 | 1 909 802 | 36 мин | 176 дн |
-| [The Most Disturbing Space Theories Explained](https://youtu.be/spymcHcV4Cs) | Bluntly Explained | 47 800 | 1 532 207 | 8 мин | 216 дн |
-| [The Cosmic Theory Scientists Are Too Afraid To Talk About](https://youtu.be/bfD3iAex60E) | Cosmic Horizons | 13 600 | 1 469 020 | 15 мин | 253 дн |
-| [What NASA Actually Found At The Bottom Of The Ocean](https://youtu.be/5qUvEJMLlOA) | Mystral | 32 600 | 1 349 680 | 37 мин | 285 дн |
-| [Wonders Of Planet   Explore 50 UNESCO World Heritage Sites in ONE Epic Journey   4K Documentary](https://youtu.be/mghQVcxuiIk) | Orca Planet TV | 11 200 | 1 280 317 | 130 мин | 142 дн |
-| [SAITAMA vs REAL LIFE Power Levels – From Humans to Cosmic Forces!](https://youtu.be/hv5nojdo6V8) | Infinity Power Scale | 32 600 | 1 142 512 | 18 мин | 205 дн |
-| [Scientists Explored the Mariana Trench—What They Found Is More Terrifying Than Space!](https://youtu.be/zYwiYcDQ49E) | Blue Nexus | 16 500 | 1 128 290 | 27 мин | 158 дн |
-| [Every Type Of Star Explained in 10 minutes](https://youtu.be/0gwHOu8ZmkU) | Bluntly Explained | 47 800 | 1 103 639 | 11 мин | 239 дн |
-| [How HUGE Is the Universe? An Answer You Won't Be Able to Believe](https://youtu.be/XrCGzLzy-lI) | Cosmic Signal | 6 670 | 1 047 687 | 36 мин | 129 дн |
-| [Why Physics Says We Will NEVER Reach Mars 🚀   Leonard Susskind Explains Reality](https://youtu.be/9TZ3dES5WWQ) | The Universe Beyond the Visible | 8 400 | 1 012 410 | 22 мин | 325 дн |
-| [BLUE PLANET   A Journey Through The Living Ocean   FULL EPISODE   4K Documentary](https://youtu.be/QvETyBh4OsI) | The Unseen Earth | 5 680 | 993 665 | 180 мин | 135 дн |
-| [The Lost Earth: A Planet Where Dinosaurs Still Ruled   Full Documentary](https://youtu.be/hkTSDqSpy8o) | WUFO Earth | 30 000 | 990 300 | 62 мин | 167 дн |
-| [Why Interstellar Travel Is Almost Impossible — The Universe Won’t Allow It   Leonard Susskind](https://youtu.be/PvM4eMIFTrw) | The Universe Beyond the Visible | 8 400 | 966 468 | 40 мин | 250 дн |
-| [Why Humans Can't Survive Deep Space](https://youtu.be/hbVWLHTvheA) | Cosmic Signal | 6 670 | 898 150 | 31 мин | 125 дн |
-| [Why Astronauts Who Go to Mars Will Never Come Back](https://youtu.be/_sXFYJPct_4) | Cosmic Signal | 6 670 | 887 932 | 37 мин | 128 дн |
-| [Nighttime   Deep Meditative Ambient Music for Sleep Beneath Shimmering Stars - Relaxing Night Music](https://youtu.be/0H9GybUt2Q0) | Astral Ambience | 29 700 | 886 361 | 120 мин | 322 дн |
-| [The Entire Jupiter Incident Lore (Every Incident, Every Survivor)](https://youtu.be/q5E1or_GGCg) | Ivan Kuria | 10 300 | 871 699 | 40 мин | 35 дн |
+| [Nature’s Most Extraordinary Moments In 4K   A Perfect Planet   BBC Earth Relax](https://youtu.be/awd9QeAiQGA) | BBC Earth Relax | 30 100 | 4 056 440 | 20 мин | 320 дн |
+| [The 2011 Jupiter Incident, Explained](https://youtu.be/-UbdqzC3cEQ) | Ivan Kuria | 10 300 | 2 386 879 | 11 мин | 36 дн |
+| [Every Type Of Black Hole Explained in 11 Minutes](https://youtu.be/GprjiFSsLOI) | Bluntly Explained | 47 800 | 1 932 318 | 11 мин | 224 дн |
+| [My Soundscape for Sleeping at the Edge of the Universe](https://youtu.be/fsxvm6W4EoY) | Polarity Ambient | 11 000 | 1 909 802 | 36 мин | 177 дн |
+| [The Most Disturbing Space Theories Explained](https://youtu.be/spymcHcV4Cs) | Bluntly Explained | 47 800 | 1 532 207 | 8 мин | 217 дн |
+| [The Cosmic Theory Scientists Are Too Afraid To Talk About](https://youtu.be/bfD3iAex60E) | Cosmic Horizons | 13 600 | 1 469 020 | 15 мин | 254 дн |
+| [What NASA Actually Found At The Bottom Of The Ocean](https://youtu.be/5qUvEJMLlOA) | Mystral | 32 600 | 1 349 680 | 37 мин | 286 дн |
+| [Wonders Of Planet   Explore 50 UNESCO World Heritage Sites in ONE Epic Journey   4K Documentary](https://youtu.be/mghQVcxuiIk) | Orca Planet TV | 11 200 | 1 280 319 | 130 мин | 143 дн |
+| [SAITAMA vs REAL LIFE Power Levels – From Humans to Cosmic Forces!](https://youtu.be/hv5nojdo6V8) | Infinity Power Scale | 32 600 | 1 142 512 | 18 мин | 206 дн |
+| [Scientists Explored the Mariana Trench—What They Found Is More Terrifying Than Space!](https://youtu.be/zYwiYcDQ49E) | Blue Nexus | 16 500 | 1 128 391 | 27 мин | 159 дн |
+| [Every Type Of Star Explained in 10 minutes](https://youtu.be/0gwHOu8ZmkU) | Bluntly Explained | 47 800 | 1 103 639 | 11 мин | 240 дн |
+| [How HUGE Is the Universe? An Answer You Won't Be Able to Believe](https://youtu.be/XrCGzLzy-lI) | Cosmic Signal | 6 670 | 1 055 050 | 36 мин | 130 дн |
+| [Why Physics Says We Will NEVER Reach Mars 🚀   Leonard Susskind Explains Reality](https://youtu.be/9TZ3dES5WWQ) | The Universe Beyond the Visible | 8 400 | 1 012 410 | 22 мин | 326 дн |
+| [BLUE PLANET   A Journey Through The Living Ocean   FULL EPISODE   4K Documentary](https://youtu.be/QvETyBh4OsI) | The Unseen Earth | 5 680 | 1 004 044 | 180 мин | 136 дн |
+| [The Lost Earth: A Planet Where Dinosaurs Still Ruled   Full Documentary](https://youtu.be/hkTSDqSpy8o) | WUFO Earth | 30 000 | 990 300 | 62 мин | 168 дн |
+| [Why Interstellar Travel Is Almost Impossible — The Universe Won’t Allow It   Leonard Susskind](https://youtu.be/PvM4eMIFTrw) | The Universe Beyond the Visible | 8 400 | 966 468 | 40 мин | 251 дн |
+| [Why Humans Can't Survive Deep Space](https://youtu.be/hbVWLHTvheA) | Cosmic Signal | 6 670 | 900 371 | 31 мин | 126 дн |
+| [Why Astronauts Who Go to Mars Will Never Come Back](https://youtu.be/_sXFYJPct_4) | Cosmic Signal | 6 670 | 889 100 | 37 мин | 129 дн |
+| [Nighttime   Deep Meditative Ambient Music for Sleep Beneath Shimmering Stars - Relaxing Night Music](https://youtu.be/0H9GybUt2Q0) | Astral Ambience | 29 700 | 886 361 | 120 мин | 323 дн |
+| [The Entire Jupiter Incident Lore (Every Incident, Every Survivor)](https://youtu.be/q5E1or_GGCg) | Ivan Kuria | 10 300 | 872 426 | 40 мин | 36 дн |
 
 ## 3. Спрос есть, свежих крупных роликов нет
 
@@ -113,17 +113,15 @@
 
 | Объект | Роликов | ≥100к за историю | Из них у каналов <100к | Вышло за 60 дней | Из них ≥20к | Лучшее у канала <100к подписчиков |
 |---|---|---|---|---|---|---|
-| **Плутон** | 486 | 57 | 11 | 18 | 0 | [James Webb Just Saw Pluto for the First Time And It Shouldn't Be Possible!](https://youtu.be/UEFAes9Xd28) — 1 282 970, «Proof», 82 600 подписчиков |
 | **Нептун** | 227 | 32 | 5 | 6 | 0 | [Neptune: The Most Unforgiving Planet in the Solar System](https://youtu.be/1TFnVu4yzBE) — 343 895, «Vistrel», 8 010 подписчиков |
-| **Планета Девять** | 213 | 26 | 2 | 2 | 0 | [A Giant Hidden Planet X Bigger Than Earth May Exist in Our Solar System](https://youtu.be/w6XH_c-60Vc) — 328 521, «BRIGHT SIDE SPACE NEWS», 5 710 подписчиков |
 | **Хаббл** | 132 | 24 | 4 | 8 | 0 | [Hubble: The Telescope That Revolutionised Our Understanding Of Space](https://youtu.be/_vfTzzXHzDk) — 175 541, «Cosmic - Space Documentaries», 76 900 подписчиков |
 | **Межзвёздные объекты (ʻOumuamua, Borisov, 3I/ATLAS)** | 356 | 17 | 6 | 9 | 0 | [Oumuamua: Visitor from Interstellar Space   Free Documentary Space](https://youtu.be/va6eXDSbzys) — 309 299, «Free Documentary - Space», 53 500 подписчиков |
 | **Нейтронные звёзды** | 177 | 17 | 3 | 2 | 1 | [Stellar Corpses: White Dwarfs, Novae, Neutron Stars, and Pulsars](https://youtu.be/b2xEktioF5s) — 447 690, «Jason Kendall», 38 000 подписчиков |
 | **Perseverance** | 86 | 17 | 2 | 1 | 0 | [DER MARS: Hat es hier Leben gegeben? Perseverance Rover auf der Suche   Strip the Cosmos S4E01](https://youtu.be/At15y8JwByQ) — 200 400, «WELT Space», 58 500 подписчиков |
-| **Уран** | 188 | 17 | 3 | 10 | 0 | [URANUS & NEPTUN: Eine rätselhafte Reise in das Sonnensystem   Strip The Cosmos S4E08 WELT SPACE](https://youtu.be/wIaGJQnypI0) — 591 484, «WELT Space», 58 500 подписчиков |
+| **Уран** | 189 | 17 | 3 | 11 | 0 | [URANUS & NEPTUN: Eine rätselhafte Reise in das Sonnensystem   Strip The Cosmos S4E08 WELT SPACE](https://youtu.be/wIaGJQnypI0) — 591 484, «WELT Space», 58 500 подписчиков |
 | **Проксима Центавра** | 68 | 11 | 3 | 0 | 0 | [Why Reaching Pluto or Proxima Centauri Is Still Impossible   Space Documentary](https://youtu.be/Vhjtzcqlvok) — 333 723, «WUFO - Science Documentaries», 46 700 подписчиков |
 | **Титан (спутник Сатурна)** | 93 | 11 | 1 | 4 | 0 | [The REAL Reason We Should Go to Titan Instead of Mars](https://youtu.be/uDAqIg7iLvg) — 125 853, «Sleep On Science», 90 700 подписчиков |
-| **Юнона (Juno)** | 41 | 9 | 1 | 6 | 0 | [Inside Jupiter - Juno Reveals the Secrets of the Solar System’s Giant](https://youtu.be/Bp3tGPINxS0) — 127 781, «Pure Science Docs», 8 140 подписчиков |
+| **Юнона (Juno)** | 41 | 9 | 1 | 6 | 0 | [Inside Jupiter - Juno Reveals the Secrets of the Solar System’s Giant](https://youtu.be/Bp3tGPINxS0) — 127 795, «Pure Science Docs», 8 140 подписчиков |
 | **Пояс Койпера** | 45 | 5 | 1 | 0 | 0 | [The Kuiper Belt: Where the Solar System Ends   Beyond Our Earth   Free Documentary Space](https://youtu.be/8ZHyKBr13no) — 878 918, «Free Documentary - Space», 53 500 подписчиков |
 | **Сверхновые** | 52 | 5 | 2 | 2 | 0 | [Stellar Evolution, Supernovae and the Fate of the Sun](https://youtu.be/df9Mgz_v_uI) — 308 159, «Jason Kendall», 38 000 подписчиков |
 | **Облако Оорта** | 36 | 3 | 1 | 0 | 0 | [The True Scale of the Oort Cloud… And Why the Solar System Never Really Ends](https://youtu.be/hy2koE4JO54) — 266 464, «Sleep On Space», 39 600 подписчиков |
@@ -139,10 +137,10 @@
 | Объект | Роликов | ≥100к за историю | Вышло за 60 дней | Из них ≥20к | Рекорд темы (канал с аудиторией) |
 |---|---|---|---|---|---|
 | Конец Вселенной | 74 | 9 | 3 | 1 | [The Beginning and End of the Universe   How the Universe Works   Science Channel](https://youtu.be/Mz86UFPMC20) — 1 902 624, «Science Channel», 5 380 000 подписчиков |
-| New Horizons | 28 | 5 | 5 | 0 | [What did NASA's New Horizons discover around Pluto?](https://youtu.be/6l4kr36TzQ4) — 9 262 826, «Astrum», 2 900 000 подписчиков |
+| New Horizons | 29 | 5 | 5 | 0 | [What did NASA's New Horizons discover around Pluto?](https://youtu.be/6l4kr36TzQ4) — 9 262 826, «Astrum», 2 900 000 подписчиков |
 | Тёмная энергия | 54 | 5 | 4 | 0 | [Anti-gravity and the True Nature of Dark Energy   Space Time   PBS Digital Studios](https://youtu.be/UwYSWAlAewc) — 2 214 421, «PBS Space Time», 3 540 000 подписчиков |
 | Тритон | 21 | 4 | 1 | 0 | [Is Triton a Moon or a Dwarf Planet?](https://youtu.be/dTNc4nRdtho) — 1 603 503, «SolarBalls», 2 260 000 подписчиков |
-| Бетельгейзе | 42 | 4 | 1 | 0 | [NASA Chief Gives Serious Warning About Betelgeuse Star Explosion](https://youtu.be/Vlju2rIGNtc) — 1 412 502, «Voyager», 578 000 подписчиков |
+| Бетельгейзе | 42 | 4 | 1 | 0 | [NASA Chief Gives Serious Warning About Betelgeuse Star Explosion](https://youtu.be/Vlju2rIGNtc) — 1 412 502, «Voyager», 580 000 подписчиков |
 | Энцелад | 45 | 3 | 0 | 0 | [We Found New Evidence of Life on Saturn's Moon Enceladus](https://youtu.be/QAj9DANPZHU) — 1 204 876, «Astrum», 2 900 000 подписчиков |
 | Кассини | 35 | 3 | 2 | 0 | [NASA Cassini's Final Images of Saturn Stunned Me](https://youtu.be/tyMbktsAScE) — 9 306 685, «Astrum», 2 900 000 подписчиков |
 | Квазары | 20 | 3 | 0 | 0 | [Why Quasars are so Awesome   Space Time](https://youtu.be/3TZEp_n3eIc) — 2 006 914, «PBS Space Time», 3 540 000 подписчиков |
@@ -154,31 +152,33 @@
 
 | Объект | Роликов | ≥100к за историю | Вышло за 60 дней | Из них ≥20к | Из них ≥100к |
 |---|---|---|---|---|---|
+| Плутон | 487 | 57 | 19 | 1 | **1** |
 | Меркурий | 216 | 34 | 15 | 1 | **1** |
-| Европа (спутник Юпитера) | 70 | 5 | 5 | 1 | **1** |
+| Планета Девять | 217 | 29 | 3 | 1 | **1** |
+| Европа (спутник Юпитера) | 70 | 5 | 4 | 1 | **1** |
 
 ## 4. Заголовки
 
 **Данных по CTR нет ни по одному чужому ролику — эту цифру YouTube отдаёт только владельцу канала.** Ниже не CTR, а корреляция приёма в заголовке с тем, взял ли ролик сто тысяч просмотров. Причинности здесь нет: «Full Documentary» не делает ролик успешным, так подписывают полнометражные работы, в которые вложились. Читать это надо как «какие заголовки стоят на удачных роликах», а не «какие заголовки делают ролик удачным».
 
-Выборка: 20 047 космических роликов длиннее восьми минут у каналов меньше 50 тысяч подписчиков, ролику больше 30 дней. Сто тысяч взяли 453 из них — базовая доля 2.3%.
+Выборка: 20 145 космических роликов длиннее восьми минут у каналов меньше 50 тысяч подписчиков, ролику больше 30 дней. Сто тысяч взяли 453 из них — базовая доля 2.2%.
 
 | Приём | Роликов | Из них ≥100к | Доля | К базовой |
 |---|---|---|---|---|
-| «Full Documentary» в заголовке | 131 | 10 | 7.6% | ×3.38 |
-| «4K» / «8K» | 671 | 35 | 5.2% | ×2.31 |
-| Год в заголовке (2024–2029) | 663 | 21 | 3.2% | ×1.40 |
-| Слово капсом | 4 456 | 109 | 2.4% | ×1.08 |
-| Число в начале («10 things…») | 1 038 | 24 | 2.3% | ×1.02 |
-| Составной заголовок (тире или двоеточие) | 11 157 | 250 | 2.2% | ×0.99 |
-| «What / Why / How» в начале | 3 299 | 72 | 2.2% | ×0.97 |
-| «Terrifying / Scary / Disturbing» | 937 | 17 | 1.8% | ×0.80 |
-| «What if…» | 187 | 3 | 1.6% | ×0.71 |
-| Вопросительный знак | 3 025 | 48 | 1.6% | ×0.70 |
-| «Just / Finally / Scientists just…» | 635 | 10 | 1.6% | ×0.70 |
-| Название объекта первым словом | 387 | 5 | 1.3% | ×0.57 |
+| «Full Documentary» в заголовке | 132 | 10 | 7.6% | ×3.37 |
+| «4K» / «8K» | 677 | 35 | 5.2% | ×2.30 |
+| Год в заголовке (2024–2029) | 665 | 21 | 3.2% | ×1.40 |
+| Слово капсом | 4 461 | 109 | 2.4% | ×1.09 |
+| Число в начале («10 things…») | 1 050 | 24 | 2.3% | ×1.02 |
+| Составной заголовок (тире или двоеточие) | 11 204 | 250 | 2.2% | ×0.99 |
+| «What / Why / How» в начале | 3 314 | 72 | 2.2% | ×0.97 |
+| «Terrifying / Scary / Disturbing» | 937 | 17 | 1.8% | ×0.81 |
+| Вопросительный знак | 3 036 | 48 | 1.6% | ×0.70 |
+| «What if…» | 190 | 3 | 1.6% | ×0.70 |
+| «Just / Finally / Scientists just…» | 636 | 10 | 1.6% | ×0.70 |
+| Название объекта первым словом | 390 | 5 | 1.3% | ×0.57 |
 | NASA в заголовке | 1 975 | 24 | 1.2% | ×0.54 |
-| «Mystery / Unsolved / We don’t know» | 382 | 4 | 1.0% | ×0.46 |
+| «Mystery / Unsolved / We don’t know» | 382 | 4 | 1.0% | ×0.47 |
 
 Что здесь действительно стоит внимания: **вопросительный знак и «What if…» стоят на роликах, которые собирают заметно хуже базы** — вдвое и втрое. Открытый вопрос в заголовке не обещает зрителю ответа, а космос смотрят за ответ. Обратная сторона той же монеты — «Mystery / Unsolved» тоже ниже базы: тайна без разгадки не продаёт. Это согласуется с честным «вот чего мы не знаем» внутри ролика, но против такой формулировки В ЗАГОЛОВКЕ.
 
@@ -190,12 +190,12 @@
 
 | Длина | Роликов | Медиана просмотров | Верхние 10% | Взяли 100к |
 |---|---|---|---|---|
-| 8–20 мин | 2 598 | 615 | 17 377 | 79 |
-| 20–35 мин | 3 679 | 478 | 15 035 | 102 |
-| 35–60 мин | 2 627 | 802 | 18 673 | 70 |
-| 60–90 мин | 2 816 | 778 | 13 258 | 60 |
-| 90–180 мин | 6 091 | 700 | 11 576 | 85 |
-| 180–∞ мин | 2 236 | 781 | 15 532 | 57 |
+| 8–20 мин | 2 614 | 624 | 17 330 | 79 |
+| 20–35 мин | 3 702 | 479 | 15 035 | 102 |
+| 35–60 мин | 2 633 | 802 | 18 673 | 70 |
+| 60–90 мин | 2 823 | 773 | 13 218 | 60 |
+| 90–180 мин | 6 129 | 695 | 11 522 | 85 |
+| 180–∞ мин | 2 244 | 781 | 15 330 | 57 |
 
 Коротко: 35–60 минут — единственная полка, где медиана, верхняя десятая процентиль и число стотысячников одновременно выше соседних. Всё, что длиннее полутора часов, — в основном фоновые и сонные ролики, и медиана там падает. Тридцатитрёхминутный ролик попадает в полку 20–35, которая по верхнему хвосту слабее.
 
@@ -203,9 +203,9 @@
 
 Суммарные просмотры не отвечают на вопрос, разгоняется тема сразу или набирает хвостом. Ответ есть в дневных срезах: у ролика, вышедшего внутри окна наблюдения, известны просмотры ровно на седьмой день его жизни — не оценка, а замер.
 
-Выборка: 713 космических роликов с честным замером на седьмой день, из них 278 доживших в наблюдении до двадцать первого.
+Выборка: 742 космических роликов с честным замером на седьмой день, из них 273 доживших в наблюдении до двадцать первого.
 
-**Космос — категория быстрого сгорания, а не длинного хвоста.** Медианный ролик собирает **96% своих трёхнедельных просмотров за первую неделю**; у четверти роликов это 99% и выше. Практический вывод: если ролик не пошёл за первую неделю, ждать, что он раскачается, почти не на что. Планировать надо повод и выход, а не «пусть полежит».
+**Космос — категория быстрого сгорания, а не длинного хвоста.** Медианный ролик собирает **95% своих трёхнедельных просмотров за первую неделю**; у четверти роликов это 99% и выше. Практический вывод: если ролик не пошёл за первую неделю, ждать, что он раскачается, почти не на что. Планировать надо повод и выход, а не «пусть полежит».
 
 По объектам — медиана и верхняя десятая процентиль просмотров на седьмой день, и отдельно доля, собранная за первую неделю. Чем доля ниже, тем длиннее у темы хвост.
 
@@ -213,13 +213,13 @@
 |---|---|---|---|---|
 | Марс | 37 | 501 | 30 845 | 98% |
 | Сатурн | 17 | 375 | 27 923 | 99% |
-| Уэбб (JWST) | 44 | 360 | 25 122 | 98% |
-| Луна | 28 | 230 | 23 743 | 91% |
-| Галактики | 59 | 188 | 29 336 | 79% |
+| Уэбб (JWST) | 43 | 331 | 25 122 | 98% |
+| Луна | 30 | 230 | 36 226 | 91% |
+| Галактики | 65 | 189 | 13 547 | 79% |
+| Плутон | 12 | 188 | 12 603 | — мало данных |
 | Чёрные дыры | 28 | 160 | 4 923 | 95% |
 | Солнце | 10 | 153 | 17 196 | — мало данных |
 | Юпитер | 22 | 142 | 679 878 | 94% |
-| Плутон | 11 | 121 | 1 456 | — мало данных |
 
 Столбец «медиана на 7-й день» — самый практичный в отчёте: это то, чего стоит ждать от ОБЫЧНОГО ролика по теме через неделю после выхода, а не от рекордного. Верхние 10% показывают, на что похож удачный исход.
 
