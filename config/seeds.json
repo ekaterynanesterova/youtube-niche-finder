@@ -12450,6 +12450,81 @@
           "channels": 46
         }
       ]
+    },
+    {
+      "id": "entire-army",
+      "group": "Найдено автоматом",
+      "subject": "entire army",
+      "format": "documentary",
+      "en": "entire army documentary",
+      "ru": "документальный фильм об армии целиком",
+      "source": "auto",
+      "addedAt": "2026-12-30",
+      "foundVia": {
+        "channels": 3,
+        "lift": 9.7,
+        "medianViews": 223609
+      }
+    },
+    {
+      "id": "skeleton",
+      "group": "Найдено автоматом",
+      "subject": "skeleton",
+      "format": "documentary",
+      "en": "skeleton documentary",
+      "ru": "документальный фильм о скелетах",
+      "source": "auto",
+      "addedAt": "2026-12-30",
+      "foundVia": {
+        "channels": 3,
+        "lift": 9.7,
+        "medianViews": 173756
+      }
+    },
+    {
+      "id": "dawn",
+      "group": "Найдено автоматом",
+      "subject": "dawn",
+      "format": "documentary",
+      "en": "dawn documentary",
+      "ru": "документальный фильм «Рассвет»",
+      "source": "auto",
+      "addedAt": "2026-12-30",
+      "foundVia": {
+        "channels": 3,
+        "lift": 8.1,
+        "medianViews": 2137791
+      }
+    },
+    {
+      "id": "couldn-t",
+      "group": "Найдено автоматом",
+      "subject": "couldn’t",
+      "format": "documentary",
+      "en": "couldn’t documentary",
+      "ru": "не удалось задокументировать",
+      "source": "auto",
+      "addedAt": "2026-12-30",
+      "foundVia": {
+        "channels": 3,
+        "lift": 8.1,
+        "medianViews": 235318
+      }
+    },
+    {
+      "id": "friendly-wife",
+      "group": "Найдено автоматом",
+      "subject": "friendly wife",
+      "format": "documentary",
+      "en": "friendly wife documentary",
+      "ru": "документальный фильм о дружелюбной жене",
+      "source": "auto",
+      "addedAt": "2026-12-30",
+      "foundVia": {
+        "channels": 3,
+        "lift": 6.9,
+        "medianViews": 155036
+      }
     }
   ]
 }
