@@ -12455,8 +12455,8 @@
       "id": "entire-army",
       "group": "Найдено автоматом",
       "subject": "entire army",
-      "format": "documentary",
-      "en": "entire army documentary",
+      "format": "explained",
+      "en": "entire army explained",
       "ru": "документальный фильм об армии целиком",
       "source": "auto",
       "addedAt": "2026-12-30",
@@ -12464,14 +12464,51 @@
         "channels": 3,
         "lift": 9.7,
         "medianViews": 223609
-      }
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 37
+        },
+        {
+          "format": "explained",
+          "score": 0.77,
+          "longShare": 1,
+          "smallShare": 0.43,
+          "channels": 46
+        },
+        {
+          "format": "full story",
+          "score": 0.73,
+          "longShare": 1,
+          "smallShare": 0.32,
+          "channels": 44
+        },
+        {
+          "format": "the truth about",
+          "score": 0.76,
+          "longShare": 1,
+          "smallShare": 0.4,
+          "channels": 44
+        },
+        {
+          "format": "",
+          "score": 0.72,
+          "longShare": 1,
+          "smallShare": 0.31,
+          "channels": 39
+        }
+      ]
     },
     {
       "id": "skeleton",
       "group": "Найдено автоматом",
       "subject": "skeleton",
-      "format": "documentary",
-      "en": "skeleton documentary",
+      "format": "the truth about",
+      "en": "the truth about skeleton",
       "ru": "документальный фильм о скелетах",
       "source": "auto",
       "addedAt": "2026-12-30",
@@ -12479,7 +12516,44 @@
         "channels": 3,
         "lift": 9.7,
         "medianViews": 173756
-      }
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.61,
+          "longShare": 1,
+          "smallShare": 0.03,
+          "channels": 32
+        },
+        {
+          "format": "explained",
+          "score": 0.64,
+          "longShare": 1,
+          "smallShare": 0.1,
+          "channels": 46
+        },
+        {
+          "format": "full story",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.07,
+          "channels": 40
+        },
+        {
+          "format": "the truth about",
+          "score": 0.71,
+          "longShare": 1,
+          "smallShare": 0.28,
+          "channels": 44
+        },
+        {
+          "format": "",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 30
+        }
+      ]
     },
     {
       "id": "dawn",
@@ -12494,7 +12568,44 @@
         "channels": 3,
         "lift": 8.1,
         "medianViews": 2137791
-      }
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.05,
+          "channels": 40
+        },
+        {
+          "format": "explained",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.06,
+          "channels": 46
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 44
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 49
+        },
+        {
+          "format": "",
+          "score": 0.63,
+          "longShare": 1,
+          "smallShare": 0.08,
+          "channels": 43
+        }
+      ]
     },
     {
       "id": "couldn-t",
@@ -12524,6 +12635,21 @@
         "channels": 3,
         "lift": 6.9,
         "medianViews": 155036
+      }
+    },
+    {
+      "id": "gave-birth",
+      "group": "Найдено автоматом",
+      "subject": "gave birth",
+      "format": "documentary",
+      "en": "gave birth documentary",
+      "ru": "документальный фильм «Родила»",
+      "source": "auto",
+      "addedAt": "2026-12-31",
+      "foundVia": {
+        "channels": 3,
+        "lift": 6,
+        "medianViews": 1095769
       }
     }
   ]
