@@ -12611,8 +12611,8 @@
       "id": "couldn-t",
       "group": "Найдено автоматом",
       "subject": "couldn’t",
-      "format": "documentary",
-      "en": "couldn’t documentary",
+      "format": "explained",
+      "en": "couldn’t explained",
       "ru": "не удалось задокументировать",
       "source": "auto",
       "addedAt": "2026-12-30",
@@ -12620,14 +12620,51 @@
         "channels": 3,
         "lift": 8.1,
         "medianViews": 235318
-      }
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.71,
+          "longShare": 1,
+          "smallShare": 0.27,
+          "channels": 43
+        },
+        {
+          "format": "explained",
+          "score": 0.84,
+          "longShare": 1,
+          "smallShare": 0.61,
+          "channels": 35
+        },
+        {
+          "format": "full story",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 41
+        },
+        {
+          "format": "the truth about",
+          "score": 0.73,
+          "longShare": 1,
+          "smallShare": 0.31,
+          "channels": 48
+        },
+        {
+          "format": "",
+          "score": 0.62,
+          "longShare": 1,
+          "smallShare": 0.04,
+          "channels": 45
+        }
+      ]
     },
     {
       "id": "friendly-wife",
       "group": "Найдено автоматом",
       "subject": "friendly wife",
-      "format": "documentary",
-      "en": "friendly wife documentary",
+      "format": "full story",
+      "en": "friendly wife full story",
       "ru": "документальный фильм о дружелюбной жене",
       "source": "auto",
       "addedAt": "2026-12-30",
@@ -12635,14 +12672,51 @@
         "channels": 3,
         "lift": 6.9,
         "medianViews": 155036
-      }
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.8,
+          "longShare": 1,
+          "smallShare": 0.5,
+          "channels": 3
+        },
+        {
+          "format": "explained",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 3
+        },
+        {
+          "format": "full story",
+          "score": 0.91,
+          "longShare": 1,
+          "smallShare": 0.77,
+          "channels": 39
+        },
+        {
+          "format": "the truth about",
+          "score": 0.6,
+          "longShare": 1,
+          "smallShare": 0,
+          "channels": 12
+        },
+        {
+          "format": "",
+          "score": 0.87,
+          "longShare": 1,
+          "smallShare": 0.68,
+          "channels": 40
+        }
+      ]
     },
     {
       "id": "gave-birth",
       "group": "Найдено автоматом",
       "subject": "gave birth",
-      "format": "documentary",
-      "en": "gave birth documentary",
+      "format": "the truth about",
+      "en": "the truth about gave birth",
       "ru": "документальный фильм «Родила»",
       "source": "auto",
       "addedAt": "2026-12-31",
@@ -12650,6 +12724,73 @@
         "channels": 3,
         "lift": 6,
         "medianViews": 1095769
+      },
+      "formatTried": [
+        {
+          "format": "documentary",
+          "score": 0.82,
+          "longShare": 1,
+          "smallShare": 0.55,
+          "channels": 47
+        },
+        {
+          "format": "explained",
+          "score": 0.67,
+          "longShare": 1,
+          "smallShare": 0.17,
+          "channels": 47
+        },
+        {
+          "format": "full story",
+          "score": 0.7,
+          "longShare": 1,
+          "smallShare": 0.25,
+          "channels": 42
+        },
+        {
+          "format": "the truth about",
+          "score": 1,
+          "longShare": 1,
+          "smallShare": 1,
+          "channels": 47
+        },
+        {
+          "format": "",
+          "score": 0.65,
+          "longShare": 1,
+          "smallShare": 0.13,
+          "channels": 40
+        }
+      ]
+    },
+    {
+      "id": "guadalcanal",
+      "group": "Найдено автоматом",
+      "subject": "guadalcanal",
+      "format": "documentary",
+      "en": "guadalcanal documentary",
+      "ru": "документальный фильм о Гуадалканале",
+      "source": "auto",
+      "addedAt": "2027-01-01",
+      "foundVia": {
+        "channels": 3,
+        "lift": 8.4,
+        "medianViews": 238880
+      }
+    },
+    {
+      "id": "deep",
+      "group": "Найдено автоматом",
+      "subject": "deep",
+      "format": "documentary",
+      "en": "deep documentary",
+      "ru": "глубокий документальный фильм",
+      "source": "auto",
+      "addedAt": "2027-01-01",
+      "foundVia": {
+        "channels": 3,
+        "lift": 7.4,
+        "medianViews": 152973
       }
     }
   ]
